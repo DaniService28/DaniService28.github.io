@@ -1,91 +1,82 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Daniel Herrera's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Daniel Herrera
+Software Engineering Student, aspiring Software Engineer.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="danherrera2708@gmail.com">danherrera2708@gmail.com</a>
+| <a href="https://www.linkedin.com/in/daniel-herrera-alvarez-306bb1251/">My LinkedIn page</a>
+| <a href="https://github.com/DaniService28">My GitHub page</a>
 <!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
+| <a href="https://github.com/YOUR_USERNAME/YOUR_REPOSITORY/blob/main/resume.pdf">Download PDF</a>
 </div>
 
 
 ## Currently
 
-Standing on the shoulders of giants
+Studying software engineering and developing practical projects in web development, data analysis, machine learning, and cloud computing.
 
 ### Specialized in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+Python, JavaScript, data preparation, machine learning, web development, REST APIs, Git, and AWS cloud fundamentals.
 
 
 ### Research interests
 
-Cooling, power series, optics, alchemy, planetary motions, apples.
+Software engineering, backend development, data engineering, cloud infrastructure, Infrastructure as Code, automation, and reliable application design.
 
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`2025 - now`
+__Brigham Young University–Idaho.__
 
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
-
+- Software Engineering
 
 
 ## Awards
 
-`2012`
-President, *Royal Society*, London, UK
-
-Associate, *French Academy of Science*, Paris, France
-
+`2025`
+Academic projects in software engineering, data analysis, and cloud infrastructure.
 
 
 ## Publications
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+<!-- A list of projects is also available [online](https://github.com/YOUR_USERNAME) -->
 
 ### Journals
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
+`2025`
+Data analysis and machine learning projects using Python, Polars, pandas, NumPy, and scikit-learn.
 
-`1669`
-Lectiones opticæ.
+`2025`
+Cloud infrastructure planning and Infrastructure as Code research for enterprise applications.
 
 etc. etc. etc.
 
 ### Patents
 
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+No patents currently.
 
 
 ## Occupation
 
-`1600`
-__Royal Mint__, London
+`2025 - now`
+__Software Engineering Student__, Brigham Young University–Idaho
 
-- Warden
-- Minted coins
+- Develops software engineering projects
+- Analyzes and prepares data for machine learning
+- Studies web development, cloud computing, and application design
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+`2026 - 2027`
+__Independent Software Engineering Projects__
 
+- Builds web applications and data analysis solutions
+- Practices programming, debugging, documentation, and technical communication
 
 
 <!-- ### Footer
 
-Last updated: May 2013 -->
+Last updated: December 2026 -->
